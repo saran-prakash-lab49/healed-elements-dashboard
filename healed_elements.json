@@ -3,37 +3,37 @@
     {
       "name": "Login Button",
       "original": "#login-button",
-      "healed": "[formcontrolname]login-button",
-      "confidence": 0.87,
-      "timestamp": "2026-11-07T07:44:48.148Z"
+      "healed": "[automation-id]login-button",
+      "confidence": 0.85,
+      "timestamp": "2026-11-14T10:49:09.250Z"
     },
     {
       "name": "Password Field",
       "original": "password",
-      "healed": "password-patched",
-      "confidence": 0.95,
-      "timestamp": "2026-11-07T16:05:10.019Z"
+      "healed": "password-dynamic",
+      "confidence": 0.91,
+      "timestamp": "2026-11-14T07:04:56.290Z"
     },
     {
       "name": "Search Box",
       "original": "#search-box",
-      "healed": "[custom-attr]search-box",
-      "confidence": 0.94,
-      "timestamp": "2026-11-07T10:03:44.862Z"
+      "healed": "[automation-id]search-box",
+      "confidence": 0.98,
+      "timestamp": "2026-11-14T06:23:08.582Z"
     },
     {
       "name": "Submit Button",
       "original": "#submit-btn",
-      "healed": "[aria-label]submit-btn",
-      "confidence": 0.89,
-      "timestamp": "2026-11-07T23:24:55.340Z"
+      "healed": "[role=\"button\"]submit-btn",
+      "confidence": 0.93,
+      "timestamp": "2026-11-14T10:57:15.670Z"
     },
     {
       "name": "Username Input",
       "original": "[placeholder='Enter username']-2025",
-      "healed": "[placeholder='Enter username']-2025-dynamic",
-      "confidence": 0.87,
-      "timestamp": "2026-11-08T05:14:29.164Z"
+      "healed": "[placeholder='Enter username']-2025-updated",
+      "confidence": 0.96,
+      "timestamp": "2026-11-14T07:41:18.594Z"
     }
   ]
 }
