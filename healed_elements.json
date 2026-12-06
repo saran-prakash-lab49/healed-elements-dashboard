@@ -3,37 +3,37 @@
     {
       "name": "Login Button",
       "original": "#login-button",
-      "healed": "[data-testid]login-button",
-      "confidence": 0.8,
-      "timestamp": "2026-11-29T01:25:40.833Z"
+      "healed": "[app-element]login-button",
+      "confidence": 0.89,
+      "timestamp": "2026-12-06T02:01:24.793Z"
     },
     {
       "name": "Password Field",
       "original": "password",
-      "healed": "password-backup",
-      "confidence": 0.94,
-      "timestamp": "2026-11-28T23:07:22.601Z"
+      "healed": "password-updated",
+      "confidence": 0.93,
+      "timestamp": "2026-12-06T00:34:43.064Z"
     },
     {
       "name": "Search Box",
       "original": "#search-box",
-      "healed": "[data-cy]search-box",
-      "confidence": 0.81,
-      "timestamp": "2026-11-29T05:20:20.430Z"
+      "healed": "[automation-id]search-box",
+      "confidence": 0.88,
+      "timestamp": "2026-12-05T23:40:58.217Z"
     },
     {
       "name": "Submit Button",
       "original": "#submit-btn",
-      "healed": "[formcontrolname]submit-btn",
-      "confidence": 0.98,
-      "timestamp": "2026-11-28T09:50:31.579Z"
+      "healed": "[app-element]submit-btn",
+      "confidence": 0.96,
+      "timestamp": "2026-12-05T13:55:00.345Z"
     },
     {
       "name": "Username Input",
       "original": "[placeholder='Enter username']-2025",
-      "healed": "[placeholder='Enter username']-2025-v1",
-      "confidence": 0.82,
-      "timestamp": "2026-11-28T12:59:42.506Z"
+      "healed": "[placeholder='Enter username']-2025-backup",
+      "confidence": 0.94,
+      "timestamp": "2026-12-05T08:57:37.396Z"
     }
   ]
 }
