@@ -3,37 +3,37 @@
     {
       "name": "Login Button",
       "original": "#login-button",
-      "healed": "[custom-attr]login-button",
-      "confidence": 0.8,
-      "timestamp": "2026-12-12T15:43:29.614Z"
+      "healed": "[data-cy]login-button",
+      "confidence": 0.81,
+      "timestamp": "2026-12-19T18:44:35.219Z"
     },
     {
       "name": "Password Field",
       "original": "password",
-      "healed": "password-v1",
-      "confidence": 0.87,
-      "timestamp": "2026-12-12T21:41:13.459Z"
+      "healed": "password-2025",
+      "confidence": 0.91,
+      "timestamp": "2026-12-19T22:46:33.348Z"
     },
     {
       "name": "Search Box",
       "original": "#search-box",
-      "healed": "[data-healed]search-box",
-      "confidence": 0.89,
-      "timestamp": "2026-12-13T10:24:58.110Z"
+      "healed": "[role=\"button\"]search-box",
+      "confidence": 0.98,
+      "timestamp": "2026-12-19T15:43:23.782Z"
     },
     {
       "name": "Submit Button",
       "original": "#submit-btn",
       "healed": "[data-testid]submit-btn",
-      "confidence": 0.96,
-      "timestamp": "2026-12-13T04:26:59.413Z"
+      "confidence": 0.85,
+      "timestamp": "2026-12-19T07:10:02.326Z"
     },
     {
       "name": "Username Input",
       "original": "[placeholder='Enter username']-2025",
-      "healed": "[placeholder='Enter username']-2025-latest",
-      "confidence": 0.85,
-      "timestamp": "2026-12-12T19:54:25.384Z"
+      "healed": "[placeholder='Enter username']-2025-alt",
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T11:12:12.896Z"
     }
   ]
 }
